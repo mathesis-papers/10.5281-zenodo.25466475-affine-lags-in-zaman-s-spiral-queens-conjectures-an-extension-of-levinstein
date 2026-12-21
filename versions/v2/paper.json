@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 68594,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "8103b22d417935352418f730077d5992c8fd00c1446cce614bba5a178d1f9e72",
+      "sha256": "8103b22d417935352418f730077d5992c8fd00c1446cce614bba5a178d1f9e72"
+    },
+    "source": {
+      "bytes": 10255,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "805dcea207d259a9f503df5f303cca6c1df7b7de464f540aa5a93f51fa1cb0d0",
+      "sha256": "805dcea207d259a9f503df5f303cca6c1df7b7de464f540aa5a93f51fa1cb0d0"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Salem Levinstein's coordinate theorem for Zaman's spiral-queens conjectures (OEIS A395348 and A395349). Each colour has eventually affine differences exactly at positive multiples of four. Among nonzero linear combinations of the Black and Red label sequences a and b, precisely the multiples of 3a+b also admit lag two.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "e2e59092b9d71a0aa393d705d496fed023c48f58",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/e2e59092b9d71a0aa393d705d496fed023c48f58/D5/S3/Combinatorics/Polyomino/OeisA395348FourLag.lean#L938"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 68594,
+      "sha256": "8103b22d417935352418f730077d5992c8fd00c1446cce614bba5a178d1f9e72",
+      "url": "/api/v1/collected-papers/zaman-a395348/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T23:53:51.025464943Z",
+    "record": "zaman-a395348",
+    "repository_name": "10.5281-zenodo.25466475-affine-lags-in-zaman-s-spiral-queens-conjectures-an-extension-of-levinstein",
+    "source": {
+      "bytes": 10255,
+      "sha256": "805dcea207d259a9f503df5f303cca6c1df7b7de464f540aa5a93f51fa1cb0d0",
+      "url": "/api/v1/collected-papers/zaman-a395348/files/source?version=2"
+    },
+    "title": "Affine lags in Zaman's spiral-queens conjectures: an extension of Levinstein's theorem",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T23:53:51.025464943Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "zaman-a395348"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:zaman-a395348:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "e2e59092b9d71a0aa393d705d496fed023c48f58",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/e2e59092b9d71a0aa393d705d496fed023c48f58/D5/S3/Combinatorics/Polyomino/OeisA395348FourLag.lean#L938"
+      },
+      "lineage": "collected:zaman-a395348:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zaman-a395348",
+      "scope": "in_scope",
+      "statement": "The play exists uniquely. For real $u,v$ not both zero put $f=ua+vb$.\nFor an integer $h>0$, the difference $f(n+h)-f(n)$ agrees with an affine\nfunction of $n$ for all sufficiently large $n$ if and only if\n\\[\n 4\\mid h \\qquad\\text{or}\\qquad (2\\mid h\\ \\text{and}\\ u=3v).\n\\]\nIn these cases, for every $n\\ge2$,\n\\[\n f(n+h)-f(n)=(u+v)h(2n+h)+(9u+11v)h/2 .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Affine lags in Zaman's spiral-queens conjectures: an extension of Levinstein's theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "zaman-a395348"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:zaman-a395348:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "e2e59092b9d71a0aa393d705d496fed023c48f58",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/e2e59092b9d71a0aa393d705d496fed023c48f58/D5/S3/Combinatorics/Polyomino/OeisA395348FourLag.lean#L938"
+      },
+      "lineage": "collected:zaman-a395348:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zaman-a395348",
+      "scope": "in_scope",
+      "statement": "The first six points in order are\n\\[\n (0,0),\\ (2,-1),\\ (1,1),\\ (-1,2),\\ (-2,0),\\ (-1,-2).\n\\]\nFor each $r\\ge3$, turns $4r-6$ through $4r-3$ are $E_r,T_r,W_r,B_r$,\nrespectively (Black, Red, Black, Red).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Affine lags in Zaman's spiral-queens conjectures: an extension of Levinstein's theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "zaman-a395348"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:zaman-a395348:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "e2e59092b9d71a0aa393d705d496fed023c48f58",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/e2e59092b9d71a0aa393d705d496fed023c48f58/D5/S3/Combinatorics/Polyomino/OeisA395348FourLag.lean#L938"
+      },
+      "lineage": "collected:zaman-a395348:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "zaman-a395348",
+      "scope": "in_scope",
+      "statement": "Zaman's recurrences hold with the indicated starting indices:\n\\[\n a(n+4)-a(n)=8n+34\\quad(n\\ge2),\\qquad\n b(n+4)-b(n)=8n+38\\quad(n\\ge0).\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Affine lags in Zaman's spiral-queens conjectures: an extension of Levinstein's theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "zaman-a395348"
+    }
+  ]
+}

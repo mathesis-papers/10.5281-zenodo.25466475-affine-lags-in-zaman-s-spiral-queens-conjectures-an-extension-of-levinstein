@@ -1,0 +1,9 @@
+Opening labels (turns 0–13): 0 9 2 15 18 21 28 31 38 47 52 61 68 75
+Greedy coordinates: turns 0–511.
+Black label formula: n=0–255; four-lag check: n=2–251.
+OEIS A395348 b-file agrees with the Black label formula: n=0–19999.
+Black periodic remainder agrees for n=2–19999.
+Red label formula: n=0–255; four-lag check: n=0–251.
+OEIS A395349 b-file agrees with the Red label formula: n=0–19999.
+Red periodic remainder agrees for n=0–19999.
+3a+b has two-step difference 16n+54 for n=2–19997.

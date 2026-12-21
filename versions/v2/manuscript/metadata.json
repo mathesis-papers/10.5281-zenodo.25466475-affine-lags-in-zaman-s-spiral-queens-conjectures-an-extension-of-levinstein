@@ -1,0 +1,23 @@
+{
+  "id": "zaman-a395348",
+  "revision": 2,
+  "problem_ids": [
+    "zaman-a395348"
+  ],
+  "topic": "Four-lag recurrences for the Black and Red labels in the alternating square-spiral queens game",
+  "title": "Affine lags in Zaman's spiral-queens conjectures: an extension of Levinstein's theorem",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend Salem Levinstein's coordinate theorem for Zaman's spiral-queens conjectures (OEIS A395348 and A395349). Each colour has eventually affine differences exactly at positive multiples of four. Among nonzero linear combinations of the Black and Red label sequences a and b, precisely the multiples of 3a+b also admit lag two.",
+  "summary": "A shell induction proves a(n+4)-a(n)=8n+34 for n>=2 and b(n+4)-b(n)=8n+38 for n>=0. The four periodic remainders give the lag classification. SpiralQueens.a395348_four_lag proves existence, uniqueness and the Black recurrence in Lean. The Red recurrence and classification have written proofs. A Python checker tests finite prefixes.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/e2e59092b9d71a0aa393d705d496fed023c48f58/D5/S3/Combinatorics/Polyomino/OeisA395348FourLag.lean#L938"
+}
