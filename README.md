@@ -5,13 +5,15 @@
 We extend Salem Levinstein's coordinate theorem for Zaman's spiral-queens conjectures (OEIS A395348 and A395349). Each colour has eventually affine differences exactly at positive multiples of four. Among nonzero linear combinations of the Black and Red label sequences a and b, precisely the multiples of 3a+b also admit lag two.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25466476](https://doi.org/10.5281/zenodo.25466476)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25466475](https://doi.org/10.5281/zenodo.25466475)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [zaman-a395348](https://mathesis-omega-research.apps.chrono-ai.fun/papers/zaman-a395348?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Affine lags in Zaman's spiral-queens conjectures: an extension of Levinstein's theorem. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/zaman-a395348?version=2
+Haobo Ma, Wenlin Zhang (2026). Affine lags in Zaman's spiral-queens conjectures: an extension of Levinstein's theorem. Mathesis, version 2. https://doi.org/10.5281/zenodo.25466476
 
 ## Statement progress
 
